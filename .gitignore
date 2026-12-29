@@ -8,11 +8,11 @@ externals/*
 assets/TEST/
 
 # Image files
-*.pgm
-*.ppm
-*.png
-*.jpg
-*.scn
+source/assets/*.pgm
+source/assets/*.ppm
+source/assets/*.png
+source/assets/*.jpg
+source/assets/*.scn
 
 # Prerequisites
 *.d
