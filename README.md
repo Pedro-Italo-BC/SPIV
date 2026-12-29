@@ -1,3 +1,3 @@
 SPIV is a vectorization tool!
 
-![SPIV LOGO](./others/assets/Cozy_SPIV.png)
+![SPIV LOGO](./others/image/Cozy_SPIV_LOGO.png)
